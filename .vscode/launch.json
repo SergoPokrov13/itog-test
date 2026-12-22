@@ -1,0 +1,34 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Задание 1: тесты Matrix",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/Задание 1/test_matrix.py",
+            "cwd": "${workspaceFolder}/Задание 1",
+            "args": ["-v"],
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Задание 2: Django — сервер",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/Задание 2/manage.py",
+            "cwd": "${workspaceFolder}/Задание 2",
+            "args": ["runserver", "--noreload"],
+            "django": true,
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Задание 2: Django — тесты",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/Задание 2/manage.py",
+            "cwd": "${workspaceFolder}/Задание 2",
+            "args": ["test", "categories", "-v", "2"],
+            "django": true,
+            "console": "integratedTerminal"
+        }
+    ]
+}
